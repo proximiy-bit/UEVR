@@ -25,8 +25,6 @@ jobs:
       - name: Checkout
         uses: actions/checkout@b4ffde65f46336ab88eb53be808477a3936bae11
         with:
-          ref: "refs/pull/${{ github.event.number }}/merge"
-          token: ${{ secrets.UESDK_PULLER || github.token }}
           submodules: recursive
           persist-credentials: false
           fetch-depth: 4
