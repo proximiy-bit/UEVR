@@ -25,6 +25,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@b4ffde65f46336ab88eb53be808477a3936bae11
         with:
+          token: ${{ github.token }}
           submodules: recursive
           persist-credentials: false
           fetch-depth: 4
